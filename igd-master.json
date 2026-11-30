@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-08",
+  "updated_at": "2026-11-30",
   "version": "1.2.11",
   "description": "Clean and non-redundant informed consent templates categorized by medical package",
   "templates": {
@@ -44,6 +44,20 @@
       "alternatif": "Melanjutkan perawatan hingga dinyatakan boleh pulang, pindah atau dirujuk ke fasilitas kesehatan lain, atau melanjutkan perawatan di rumah dengan kontrol rawat jalan",
       "lain_lain": "Pasien dianjurkan segera kembali ke IGD atau fasilitas kesehatan terdekat bila kondisi memburuk. Pembiayaan perawatan pada pasien APS mengikuti ketentuan penjamin yang berlaku. Segala akibat dari keputusan pulang atas permintaan sendiri menjadi tanggung jawab pasien atau keluarga/wali",
       "checklist": false
+    },
+    "Tindakan Aff Hecting (Pengangkatan Jahitan Luka)": {
+      "alternatif": "Menunda pengangkatan jahitan bila luka belum menyatu, pengangkatan sebagian jahitan secara bertahap, atau penggunaan benang yang dapat diserap tubuh sehingga tidak perlu diangkat",
+      "checklist": false,
+      "dasar_diagnosis": "Anamnesis riwayat penjahitan luka (waktu, lokasi, dan jenis benang) serta pemeriksaan fisik luka untuk menilai penyatuan tepi luka dan ada tidaknya tanda infeksi",
+      "indikasi": "Luka jahitan yang telah menyembuh sesuai waktu pengangkatan jahitan berdasarkan lokasi luka (misalnya wajah sekitar 5 hari, kulit kepala dan badan 7 hingga 10 hari, anggota gerak dan sendi 10 hingga 14 hari), atau jahitan yang perlu diangkat lebih awal karena infeksi, abses, atau reaksi terhadap benang",
+      "komplikasi": "Luka terbuka kembali (dehisensi) bila luka belum menyatu sempurna, infeksi luka, sisa benang tertinggal di bawah kulit, bekas jahitan atau jaringan parut",
+      "lain_lain": "Pasien dianjurkan menjaga luka tetap bersih dan kering, menghindari tarikan atau tekanan berlebih pada bekas luka selama beberapa hari, dan segera kembali bila luka terbuka, bengkak, kemerahan, nyeri bertambah, atau keluar nanah",
+      "package": "Bedah Umum",
+      "prognosis": "Baik pada luka yang telah menyembuh",
+      "resiko": "Rasa nyeri ringan atau tidak nyaman, perdarahan kecil di bekas tusukan jahitan",
+      "tata_cara": "Luka dibersihkan dengan cairan antiseptik, simpul jahitan diangkat sedikit dengan pinset, benang dipotong di dekat kulit dengan gunting atau pisau khusus, lalu benang ditarik keluar ke arah luka agar tepi luka tidak tertarik terbuka; pada luka yang belum menyatu sempurna dapat dilakukan pengangkatan sebagian jahitan (selang-seling) dan dipasang plester penguat luka (steri-strip), kemudian luka ditutup kasa bila diperlukan",
+      "tindakan": "Tindakan Aff Hecting (Pengangkatan Jahitan Luka)",
+      "tujuan": "Mengangkat benang jahitan yang tidak lagi diperlukan setelah luka menyatu untuk mencegah infeksi, reaksi jaringan, dan bekas jahitan yang berlebihan"
     },
     "Tindakan Akselerasi Persalinan dengan Oksitosin": {
       "alternatif": "Observasi lanjutan, amniotomi bila memenuhi syarat, atau tindakan operatif sesuai indikasi obstetri.",
