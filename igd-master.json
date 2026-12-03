@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-03",
   "version": "1.2.11",
   "description": "Clean and non-redundant informed consent templates categorized by medical package",
   "templates": {
@@ -3335,20 +3335,6 @@
       "tindakan": "Tindakan Pungsi Lumbal",
       "tujuan": "Menegakkan diagnosis."
     },
-    "Tindakan Reduksi Fraktur Nasal Tertutup": {
-      "alternatif": "Observasi tanpa reduksi pada fraktur minimal tanpa deformitas atau obstruksi signifikan, atau rinoplasti/septoplasti elektif tertunda bila terdapat deformitas residual",
-      "checklist": false,
-      "dasar_diagnosis": "Pemeriksaan fisik (deformitas nasal, krepitasi, nyeri tekan) dan rinoskopi anterior untuk menilai septum, didukung pencitraan bila dicurigai fraktur kompleks",
-      "indikasi": "Fraktur tulang hidung dengan deformitas nyata, deviasi septum, atau obstruksi jalan napas hidung, tanpa disertai kerusakan struktur intranasal yang memerlukan pendekatan terbuka",
-      "komplikasi": "Deformitas nasal residual, obstruksi jalan napas menetap, hematoma septum, infeksi",
-      "lain_lain": "-",
-      "package": "ENT Advanced",
-      "prognosis": "Baik bila dilakukan dalam periode optimal (sebelum konsolidasi tulang, umumnya dalam 1-2 minggu pascacedera); hasil dapat kurang optimal bila dilakukan setelah periode ini",
-      "resiko": "Perdarahan, infeksi, hasil kosmetik tidak optimal, kekambuhan deviasi septum",
-      "tata_cara": "Dilakukan anestesi lokal atau umum, reduksi manual fragmen tulang hidung menggunakan instrumen elevator nasal, koreksi deviasi septum bila ada, dilanjutkan pemasangan splint eksterna atau tampon intranasal untuk mempertahankan posisi",
-      "tindakan": "Tindakan Reduksi Fraktur Nasal Tertutup",
-      "tujuan": "Mengembalikan bentuk dan fungsi hidung (jalan napas) yang optimal serta mencegah deformitas permanen"
-    },
     "Tindakan Reduksi Parafimosis dan Dorsumsisi": {
       "package": "Urologi",
       "tindakan": "Tindakan Reduksi Parafimosis dan Dorsumsisi",
@@ -3572,6 +3558,20 @@
       "tata_cara": "Pasien diberikan analgesia dan/atau sedasi ringan, diposisikan berbaring dengan panggul sedikit ditinggikan (posisi Trendelenburg), kemudian dilakukan penekanan lembut dan bertahap pada benjolan ke arah pintu hernia hingga isi hernia masuk kembali ke rongga perut",
       "tindakan": "Tindakan Reposisi Hernia Inkarserata (Taksis)",
       "tujuan": "Mengembalikan isi hernia ke rongga perut untuk menghilangkan jepitan, mengurangi nyeri, dan mencegah strangulasi sambil menunggu operasi terencana"
+    },
+    "Tindakan Reposisi Nasal (Reduksi Fraktur Nasal Tertutup)": {
+      "alternatif": "Observasi tanpa reduksi pada fraktur minimal tanpa deformitas atau obstruksi signifikan, atau rinoplasti/septoplasti elektif tertunda bila terdapat deformitas residual",
+      "checklist": false,
+      "dasar_diagnosis": "Pemeriksaan fisik (deformitas nasal, krepitasi, nyeri tekan) dan rinoskopi anterior untuk menilai septum, didukung pencitraan bila dicurigai fraktur kompleks",
+      "indikasi": "Fraktur tulang hidung dengan deformitas nyata, deviasi septum, atau obstruksi jalan napas hidung, tanpa disertai kerusakan struktur intranasal yang memerlukan pendekatan terbuka",
+      "komplikasi": "Deformitas nasal residual, obstruksi jalan napas menetap, hematoma septum, infeksi",
+      "lain_lain": "Setelah tindakan pasien dianjurkan: tidur dengan kepala ditinggikan, kompres dingin pada hidung dan sekitar mata selama 48 jam pertama, tidak membuang ingus dengan keras, bersin dengan mulut terbuka, serta menghindari benturan, olahraga kontak, dan penggunaan kacamata yang menekan batang hidung selama kurang lebih 4-6 minggu. Tampon intranasal umumnya dilepas dalam 2-5 hari dan splint eksterna dalam 7-10 hari sesuai jadwal kontrol. Pasien atau keluarga diminta segera ke IGD bila terjadi perdarahan hidung yang tidak berhenti, hidung tersumbat disertai nyeri dan bengkak yang memberat (curiga hematoma septum), demam, atau keluar cairan bening dari hidung",
+      "package": "ENT Advanced",
+      "prognosis": "Baik bila dilakukan dalam periode optimal (sebelum konsolidasi tulang, umumnya dalam 1-2 minggu pascacedera); hasil dapat kurang optimal bila dilakukan setelah periode ini",
+      "resiko": "Perdarahan, infeksi, hasil kosmetik tidak optimal, kekambuhan deviasi septum",
+      "tata_cara": "Dilakukan anestesi lokal atau umum, reduksi manual fragmen tulang hidung menggunakan instrumen elevator nasal, koreksi deviasi septum bila ada, dilanjutkan pemasangan splint eksterna atau tampon intranasal untuk mempertahankan posisi",
+      "tindakan": "Tindakan Reposisi Nasal (Reduksi Fraktur Nasal Tertutup)",
+      "tujuan": "Mengembalikan bentuk dan fungsi hidung (jalan napas) yang optimal serta mencegah deformitas permanen"
     },
     "Tindakan Reposisi Sendi": {
       "alternatif": "Reposisi terbuka melalui tindakan operasi.",
