@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-11",
   "version": "1.2.11",
   "description": "Clean and non-redundant informed consent templates categorized by medical package",
   "templates": {
@@ -3531,6 +3531,34 @@
       "tindakan": "Tindakan Replantasi Digit Traumatik",
       "tujuan": "Mengembalikan kontinuitas dan fungsi digit yang teramputasi sebisa mungkin, termasuk sensibilitas dan mobilitas"
     },
+    "Tindakan Reposisi Dislokasi TMJ Pro Operasi (Anestesi Umum)": {
+      "package": "ENT Advanced",
+      "tindakan": "Tindakan Reposisi Dislokasi TMJ Pro Operasi (Anestesi Umum)",
+      "indikasi": "Dislokasi sendi rahang (TMJ) yang gagal direposisi di IGD, dislokasi yang sudah berlangsung lama (lebih dari beberapa hari hingga kronik), pasien dengan kejang otot rahang berat atau tidak kooperatif, atau dislokasi yang disertai patah tulang rahang",
+      "dasar_diagnosis": "Anamnesis dan pemeriksaan fisik dislokasi sendi rahang, riwayat upaya reposisi sebelumnya, foto rontgen atau CT scan rahang untuk menilai posisi sendi dan menyingkirkan patah tulang, serta pemeriksaan laboratorium pra-operasi dan pemeriksaan pra-anestesi",
+      "tata_cara": "Pasien dipuasakan sesuai protokol dan menjalani pemeriksaan pra-anestesi, kemudian di kamar operasi dengan anestesi umum dan pelemas otot dilakukan reposisi manual rahang ke posisi normal; bila gagal dapat digunakan alat bantu pengungkit atau traksi melalui sayatan kecil di sudut rahang, setelah berhasil rahang difiksasi sementara dengan pembalut kepala-dagu atau ikatan kawat/karet antargigi (fiksasi intermaksila) sesuai kebutuhan; pada dislokasi kronik atau berulang dapat dipertimbangkan tindakan bedah sendi rahang sesuai temuan dan dengan persetujuan tersendiri",
+      "tujuan": "Mengembalikan sendi rahang ke posisi normal sehingga mulut dapat menutup kembali, mengurangi nyeri, serta memulihkan fungsi bicara, makan, dan menelan",
+      "resiko": "Nyeri dan bengkak rahang, sulit membuka mulut sementara, mual dan muntah setelah pembiusan, cedera gigi atau bibir, keterbatasan makan dan bicara selama fiksasi, komplikasi anestesi umum",
+      "komplikasi": "Dislokasi berulang, reposisi gagal sehingga memerlukan operasi terbuka pada sendi rahang, patah tulang rahang, cedera saraf wajah (kelemahan otot wajah) pada tindakan dengan sayatan, infeksi, kekakuan sendi rahang",
+      "prognosis": "Baik pada dislokasi akut yang berhasil direposisi; pada dislokasi lama atau kronik reposisi lebih sulit dan risiko kambuh lebih tinggi sehingga dapat memerlukan tindakan bedah lanjutan",
+      "alternatif": "Reposisi manual di IGD dengan obat pereda nyeri, pelemas otot, atau bius lokal (pada dislokasi akut), atau tindakan bedah sendi rahang (misalnya eminektomi) pada dislokasi kronik/berulang",
+      "lain_lain": "Pasien dipuasakan sebelum operasi sesuai instruksi dokter anestesi. Setelah tindakan pasien dianjurkan membatasi membuka mulut lebar selama 2-4 minggu: menahan dagu dengan tangan saat menguap, makan makanan lunak dalam potongan kecil, tidak menggigit makanan besar atau keras, serta memakai pembalut kepala-dagu bila diberikan. Pasien diminta kontrol ke poli bedah mulut/gigi atau THT sesuai jadwal, dan segera kembali ke IGD bila rahang kembali terkunci, nyeri hebat, atau sulit bernapas dan menelan. Bila dipasang fiksasi antargigi, pasien mengikuti instruksi makan makanan cair/lunak dan menjaga kebersihan mulut",
+      "checklist": false
+    },
+    "Tindakan Reposisi Dislokasi TMJ di IGD (Reduksi Manual Sendi Rahang)": {
+      "package": "ENT Advanced",
+      "tindakan": "Tindakan Reposisi Dislokasi TMJ di IGD (Reduksi Manual Sendi Rahang)",
+      "indikasi": "Dislokasi sendi rahang (sendi temporomandibular/TMJ) akut, yaitu mulut terkunci dalam posisi terbuka dan tidak dapat ditutup setelah menguap lebar, tertawa, muntah, membuka mulut lebar, atau benturan ringan, tanpa disertai patah tulang rahang",
+      "dasar_diagnosis": "Anamnesis (mulut tiba-tiba tidak dapat ditutup, riwayat dislokasi sebelumnya) dan pemeriksaan fisik (mulut terbuka terkunci, dagu maju atau miring, cekungan di depan telinga, nyeri, sulit bicara dan menelan); foto rontgen rahang bila ada riwayat benturan atau dicurigai patah tulang",
+      "tata_cara": "Pasien dijelaskan prosedur dan diposisikan duduk dengan kepala bersandar, dapat diberikan obat pereda nyeri, pelemas otot, atau penenang ringan dan/atau suntikan bius lokal di depan telinga sesuai kebutuhan, kemudian dokter dengan ibu jari yang dilapisi kasa menekan gigi geraham bawah ke arah bawah lalu mendorong rahang ke belakang hingga sendi kembali ke tempatnya (atau teknik reposisi lain yang sesuai), setelah berhasil dinilai gigitan dan gerakan rahang, lalu rahang distabilkan dengan pembalut kepala-dagu bila diperlukan",
+      "tujuan": "Mengembalikan sendi rahang ke posisi normal sehingga mulut dapat menutup kembali, mengurangi nyeri, serta memulihkan fungsi bicara, makan, dan menelan",
+      "resiko": "Nyeri selama tindakan, rasa kaku dan nyeri rahang beberapa hari, efek samping obat penenang atau pelemas otot (mengantuk, pusing, napas melambat), reaksi terhadap obat bius lokal",
+      "komplikasi": "Reposisi gagal sehingga memerlukan reposisi dengan pembiusan umum di kamar operasi, dislokasi berulang, cedera gigi atau patah tulang rahang (jarang), nyeri sendi rahang berkepanjangan",
+      "prognosis": "Baik; reposisi umumnya berhasil di IGD terutama bila dilakukan segera setelah kejadian, namun risiko kambuh cukup tinggi terutama pada pasien dengan riwayat dislokasi berulang",
+      "alternatif": "Reposisi dengan sedasi dalam atau anestesi umum di kamar operasi, atau tindakan bedah sendi rahang pada dislokasi berulang/kronik",
+      "lain_lain": "Setelah tindakan pasien dianjurkan membatasi membuka mulut lebar selama 2-4 minggu: menahan dagu dengan tangan saat menguap, makan makanan lunak dalam potongan kecil, tidak menggigit makanan besar atau keras, serta memakai pembalut kepala-dagu bila diberikan. Pasien diminta kontrol ke poli bedah mulut/gigi atau THT sesuai jadwal, dan segera kembali ke IGD bila rahang kembali terkunci, nyeri hebat, atau sulit bernapas dan menelan. Bila reposisi di IGD tidak berhasil, akan direncanakan reposisi di kamar operasi dengan persetujuan tersendiri",
+      "checklist": false
+    },
     "Tindakan Reposisi Fraktur Tertutup (Closed Reduction)": {
       "package": "Orthopedi",
       "tindakan": "Tindakan Reposisi Fraktur Tertutup (Closed Reduction)",
@@ -3559,19 +3587,33 @@
       "tindakan": "Tindakan Reposisi Hernia Inkarserata (Taksis)",
       "tujuan": "Mengembalikan isi hernia ke rongga perut untuk menghilangkan jepitan, mengurangi nyeri, dan mencegah strangulasi sambil menunggu operasi terencana"
     },
-    "Tindakan Reposisi Nasal (Reduksi Fraktur Nasal Tertutup)": {
-      "alternatif": "Observasi tanpa reduksi pada fraktur minimal tanpa deformitas atau obstruksi signifikan, atau rinoplasti/septoplasti elektif tertunda bila terdapat deformitas residual",
+    "Tindakan Reposisi Nasal Pro Operasi (Reduksi Fraktur Nasal Tertutup, Anestesi Umum)": {
+      "alternatif": "Reposisi di IGD dengan bius lokal pada pasien dewasa kooperatif dengan patah tulang sederhana, observasi tanpa reposisi pada patah tulang tanpa perubahan bentuk atau sumbatan, atau operasi koreksi hidung (septorinoplasti) terencana setelah tulang menyatu",
       "checklist": false,
-      "dasar_diagnosis": "Pemeriksaan fisik (deformitas nasal, krepitasi, nyeri tekan) dan rinoskopi anterior untuk menilai septum, didukung pencitraan bila dicurigai fraktur kompleks",
-      "indikasi": "Fraktur tulang hidung dengan deformitas nyata, deviasi septum, atau obstruksi jalan napas hidung, tanpa disertai kerusakan struktur intranasal yang memerlukan pendekatan terbuka",
-      "komplikasi": "Deformitas nasal residual, obstruksi jalan napas menetap, hematoma septum, infeksi",
-      "lain_lain": "Setelah tindakan pasien dianjurkan: tidur dengan kepala ditinggikan, kompres dingin pada hidung dan sekitar mata selama 48 jam pertama, tidak membuang ingus dengan keras, bersin dengan mulut terbuka, serta menghindari benturan, olahraga kontak, dan penggunaan kacamata yang menekan batang hidung selama kurang lebih 4-6 minggu. Tampon intranasal umumnya dilepas dalam 2-5 hari dan splint eksterna dalam 7-10 hari sesuai jadwal kontrol. Pasien atau keluarga diminta segera ke IGD bila terjadi perdarahan hidung yang tidak berhenti, hidung tersumbat disertai nyeri dan bengkak yang memberat (curiga hematoma septum), demam, atau keluar cairan bening dari hidung",
+      "dasar_diagnosis": "Pemeriksaan fisik (perubahan bentuk hidung, krepitasi, nyeri tekan) dan rinoskopi anterior untuk menilai septum, didukung foto rontgen atau CT scan bila dicurigai patah tulang kompleks, serta pemeriksaan laboratorium pra-operasi dan pemeriksaan pra-anestesi",
+      "indikasi": "Patah tulang hidung (fraktur nasal) dengan perubahan bentuk atau sumbatan napas hidung yang memerlukan reposisi di kamar operasi: pasien anak atau tidak kooperatif, patah tulang dengan pergeseran berat/remuk (kominutif) atau disertai pergeseran sekat hidung (septum), gagal reposisi dengan bius lokal, atau disertai cedera wajah lain yang ditangani bersamaan",
+      "komplikasi": "Hidung tetap bengkok atau kembali bergeser sehingga memerlukan operasi lanjutan, sumbatan napas hidung menetap, hematoma atau abses septum, perforasi septum, infeksi, gangguan penciuman, perdarahan yang memerlukan tindakan ulang",
+      "lain_lain": "Pasien dipuasakan sebelum operasi sesuai instruksi dokter anestesi. Setelah tindakan pasien dianjurkan: tidur dengan kepala ditinggikan, kompres dingin pada hidung dan sekitar mata selama 48 jam pertama, tidak membuang ingus dengan keras, bersin dengan mulut terbuka, serta menghindari benturan, olahraga kontak, dan penggunaan kacamata yang menekan batang hidung selama kurang lebih 4-6 minggu. Tampon hidung umumnya dilepas dalam 2-5 hari dan bidai (splint) luar hidung dalam 7-10 hari sesuai jadwal kontrol. Pasien atau keluarga diminta segera ke IGD bila terjadi perdarahan hidung yang tidak berhenti, hidung tersumbat disertai nyeri dan bengkak yang memberat (curiga hematoma septum), demam, atau keluar cairan bening dari hidung",
       "package": "ENT Advanced",
       "prognosis": "Baik bila dilakukan dalam periode optimal (sebelum konsolidasi tulang, umumnya dalam 1-2 minggu pascacedera); hasil dapat kurang optimal bila dilakukan setelah periode ini",
-      "resiko": "Perdarahan, infeksi, hasil kosmetik tidak optimal, kekambuhan deviasi septum",
-      "tata_cara": "Dilakukan anestesi lokal atau umum, reduksi manual fragmen tulang hidung menggunakan instrumen elevator nasal, koreksi deviasi septum bila ada, dilanjutkan pemasangan splint eksterna atau tampon intranasal untuk mempertahankan posisi",
-      "tindakan": "Tindakan Reposisi Nasal (Reduksi Fraktur Nasal Tertutup)",
+      "resiko": "Perdarahan dari hidung, bengkak dan lebam di sekitar hidung dan mata, nyeri, rasa tersumbat selama tampon terpasang, mual dan muntah setelah pembiusan, komplikasi anestesi umum",
+      "tata_cara": "Pasien dipuasakan sesuai protokol dan menjalani pemeriksaan pra-anestesi, kemudian di kamar operasi dengan anestesi umum tulang hidung yang bergeser dikembalikan ke posisinya menggunakan alat elevator dan/atau forsep khusus, dilakukan koreksi posisi sekat hidung (septum) bila bergeser, dinilai kesimetrisan hidung, lalu dipasang tampon hidung dan bidai (splint) luar hidung untuk mempertahankan posisi; bila diperlukan dapat dilanjutkan tindakan terbuka sesuai temuan saat operasi",
+      "tindakan": "Tindakan Reposisi Nasal Pro Operasi (Reduksi Fraktur Nasal Tertutup, Anestesi Umum)",
       "tujuan": "Mengembalikan bentuk dan fungsi hidung (jalan napas) yang optimal serta mencegah deformitas permanen"
+    },
+    "Tindakan Reposisi Nasal di IGD (Reduksi Fraktur Nasal Tertutup, Anestesi Lokal)": {
+      "package": "ENT Advanced",
+      "tindakan": "Tindakan Reposisi Nasal di IGD (Reduksi Fraktur Nasal Tertutup, Anestesi Lokal)",
+      "indikasi": "Patah tulang hidung (fraktur nasal) tertutup yang baru terjadi dengan perubahan bentuk hidung (bengkok/miring) atau sumbatan napas hidung, pada pasien yang kooperatif, tanpa luka terbuka luas, tanpa hematoma septum, dan tanpa cedera wajah atau kepala lain yang memerlukan penanganan di kamar operasi",
+      "dasar_diagnosis": "Anamnesis riwayat benturan pada hidung, pemeriksaan fisik (perubahan bentuk, krepitasi, nyeri tekan, bengkak), dan rinoskopi anterior untuk menilai sekat hidung (septum) serta menyingkirkan hematoma septum; foto rontgen atau CT scan bila dicurigai patah tulang wajah lain",
+      "tata_cara": "Pasien diposisikan duduk atau setengah duduk, dilakukan pembiusan lokal dengan tampon kapas berisi obat bius dan pengerut pembuluh darah di dalam hidung serta suntikan obat bius lokal di sekitar tulang hidung, kemudian tulang hidung yang bergeser dikembalikan ke posisinya dengan tekanan jari dan/atau alat elevator, dinilai kesimetrisan hidung dan kelancaran napas hidung, lalu dipasang tampon hidung dan/atau bidai (splint) luar hidung untuk mempertahankan posisi",
+      "tujuan": "Mengembalikan bentuk dan fungsi hidung (jalan napas) yang optimal serta mencegah perubahan bentuk menetap",
+      "resiko": "Nyeri dan rasa tidak nyaman selama tindakan, mimisan, bengkak dan lebam di sekitar hidung dan mata, reaksi terhadap obat bius lokal, pingsan sesaat (reaksi vasovagal), rasa tersumbat selama tampon terpasang",
+      "komplikasi": "Hidung tetap bengkok atau kembali bergeser sehingga memerlukan tindakan ulang atau operasi, sumbatan napas hidung menetap, hematoma atau abses septum, perforasi septum, infeksi, perdarahan berulang",
+      "prognosis": "Baik bila dilakukan dalam periode optimal (umumnya dalam 1-2 minggu setelah cedera, sebelum tulang menyatu); sebagian pasien tetap memerlukan operasi koreksi hidung (septorinoplasti) bila hasil kurang memuaskan",
+      "alternatif": "Reposisi di kamar operasi dengan anestesi umum, observasi tanpa reposisi pada patah tulang tanpa perubahan bentuk atau sumbatan, atau operasi koreksi hidung (septorinoplasti) terencana di kemudian hari",
+      "lain_lain": "Setelah tindakan pasien dianjurkan: tidur dengan kepala ditinggikan, kompres dingin pada hidung dan sekitar mata selama 48 jam pertama, tidak membuang ingus dengan keras, bersin dengan mulut terbuka, serta menghindari benturan, olahraga kontak, dan penggunaan kacamata yang menekan batang hidung selama kurang lebih 4-6 minggu. Tampon hidung umumnya dilepas dalam 2-5 hari dan bidai (splint) luar hidung dalam 7-10 hari sesuai jadwal kontrol. Pasien atau keluarga diminta segera ke IGD bila terjadi perdarahan hidung yang tidak berhenti, hidung tersumbat disertai nyeri dan bengkak yang memberat (curiga hematoma septum), demam, atau keluar cairan bening dari hidung. Bila reposisi di IGD tidak berhasil atau pasien tidak dapat mentoleransi tindakan, akan direncanakan reposisi di kamar operasi dengan persetujuan tersendiri",
+      "checklist": false
     },
     "Tindakan Reposisi Sendi": {
       "alternatif": "Reposisi terbuka melalui tindakan operasi.",
