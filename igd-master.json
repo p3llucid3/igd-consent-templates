@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "version": "1.2.11",
   "description": "Clean and non-redundant informed consent templates categorized by medical package",
   "templates": {
@@ -3166,6 +3166,20 @@
       "tata_cara": "Monitoring hemodinamik, ventilasi mekanik, terapi cairan dan obat sesuai indikasi.",
       "tindakan": "Perawatan Intensif di ICU",
       "tujuan": "Menstabilkan fungsi organ vital."
+    },
+    "Tindakan Perawatan Konservatif (Terapi Non-Operatif)": {
+      "package": "Terapi Medis",
+      "tindakan": "Tindakan Perawatan Konservatif (Terapi Non-Operatif)",
+      "indikasi": "Kondisi medis atau bedah yang berdasarkan penilaian dokter saat ini dapat ditangani tanpa operasi atau tindakan invasif besar, misalnya radang usus buntu tanpa komplikasi, sumbatan usus parsial, pankreatitis, perdarahan saluran cerna yang stabil, cedera organ padat perut (hati/limpa) dengan kondisi stabil, patah tulang yang dapat ditangani dengan bidai atau gips, atau cedera kepala ringan hingga sedang; termasuk pasien yang memilih penanganan konservatif setelah mendapat penjelasan mengenai pilihan operasi",
+      "dasar_diagnosis": "Anamnesis, pemeriksaan fisik, pemeriksaan laboratorium, dan pencitraan (rontgen, USG, atau CT scan) sesuai kondisi, serta penilaian dokter penanggung jawab pasien (DPJP) bahwa kondisi pasien saat ini stabil dan memungkinkan penanganan tanpa operasi",
+      "tata_cara": "Pasien dirawat inap atau diobservasi dengan pemantauan berkala tanda vital, keluhan, pemeriksaan fisik, serta pemeriksaan laboratorium dan pencitraan ulang sesuai kebutuhan. Penanganan dapat meliputi tirah baring, puasa sementara, pemasangan selang lambung (NGT) atau kateter urin bila diperlukan, pemberian cairan infus, obat pereda nyeri, antibiotik, dan obat lain sesuai diagnosis, pemasangan bidai, gips, atau traksi pada cedera tulang, serta transfusi darah bila diperlukan. Bila selama perawatan kondisi memburuk atau tidak membaik, rencana penanganan dapat diubah menjadi tindakan operasi atau tindakan invasif lain",
+      "tujuan": "Mengatasi penyakit atau cedera tanpa operasi bila memungkinkan sehingga pasien terhindar dari risiko pembedahan dan pembiusan, dengan tetap memantau ketat agar operasi dapat segera dilakukan bila diperlukan",
+      "resiko": "Perbaikan keluhan dapat berlangsung lebih lambat, lama rawat inap lebih panjang, rasa tidak nyaman akibat puasa atau selang yang terpasang, efek samping obat (alergi, gangguan lambung, gangguan fungsi ginjal atau hati), serta komplikasi tirah baring lama seperti luka tekan, radang paru, dan bekuan darah di tungkai",
+      "komplikasi": "Penanganan konservatif gagal sehingga tetap memerlukan operasi, perburukan penyakit selama observasi (misalnya usus buntu pecah, perdarahan berulang, infeksi meluas hingga sepsis), penyakit kambuh di kemudian hari, penyambungan tulang yang tidak sempurna pada patah tulang, serta komplikasi yang dapat mengancam nyawa pada kondisi tertentu",
+      "prognosis": "Bergantung pada diagnosis, derajat penyakit, dan respons terhadap pengobatan; umumnya baik pada pasien yang dipilih dengan tepat dan dipantau secara ketat",
+      "alternatif": "Tindakan operasi atau tindakan invasif lain sesuai diagnosis, rujukan ke fasilitas kesehatan lain, atau penolakan pengobatan dengan konsekuensi yang telah dijelaskan",
+      "lain_lain": "Diagnosis dan rencana perawatan konservatif dijelaskan secara spesifik oleh dokter. Pasien dan keluarga diminta segera melapor kepada perawat atau dokter bila keluhan memberat, seperti nyeri bertambah hebat, demam, muntah terus-menerus, perdarahan, sesak napas, penurunan kesadaran, atau rasa kebas, dingin, dan pucat pada anggota gerak yang dibidai atau digips. Bila kemudian diperlukan operasi atau tindakan invasif lain, akan dimintakan persetujuan tindakan tersendiri",
+      "checklist": false
     },
     "Tindakan Perawatan Luka Bakar Intensif": {
       "alternatif": "Perawatan rawat jalan pada luka bakar ringan.",
