@@ -391,6 +391,20 @@
     "tindakan": "Tindakan Herniotomi",
     "tujuan": "Mencegah inkarserasi dan strangulasi."
   },
+  "Tindakan Herniotomi dan Herniorafi / Hernioplasti": {
+    "alternatif": "Observasi berkala pada hernia kecil tanpa keluhan pada dewasa, penggunaan penyangga hernia (truss) sementara, atau reposisi manual (taksis) pada hernia inkarserata tanpa tanda strangulasi sebelum operasi terencana",
+    "checklist": false,
+    "dasar_diagnosis": "Anamnesis (benjolan yang hilang timbul saat mengejan, batuk, atau berdiri; nyeri; tanda sumbatan usus seperti muntah dan perut kembung) dan pemeriksaan fisik, didukung USG atau pemeriksaan penunjang lain bila diagnosis meragukan, serta pemeriksaan laboratorium dan pemeriksaan pra-anestesi sebelum operasi",
+    "indikasi": "Hernia inguinalis, femoralis, umbilikalis, atau insisional (turun berok atau benjolan di lipat paha, pusar, atau bekas luka operasi) yang menimbulkan keluhan atau berisiko terjepit, baik secara terencana (elektif) maupun darurat pada hernia yang tidak dapat dimasukkan kembali (inkarserata) atau terjepit dengan gangguan aliran darah (strangulata)",
+    "komplikasi": "Infeksi luka atau infeksi mesh, hematoma, kekambuhan hernia, nyeri lipat paha berkepanjangan akibat iritasi saraf, cedera saluran sperma (vas deferens) atau pembuluh darah testis yang dapat menyebabkan pengecilan testis atau gangguan kesuburan, cedera kandung kemih atau usus, trombosis vena dalam, komplikasi anestesi; pada hernia strangulata dapat terjadi kebocoran sambungan usus, infeksi rongga perut, dan sepsis",
+    "lain_lain": "Pada anak umumnya cukup dilakukan herniotomi tanpa herniorafi. Setelah operasi pasien dianjurkan tidak mengangkat beban berat dan menghindari mengejan selama 4-6 minggu, mengatasi batuk kronis dan sembelit, serta menjaga luka tetap kering dan bersih. Pasien atau keluarga diminta segera ke IGD bila luka bernanah, demam, bengkak di kantong buah zakar membesar, nyeri hebat, atau muntah disertai perut kembung",
+    "package": "Bedah Umum",
+    "prognosis": "Baik; sebagian besar pasien pulih dan dapat kembali beraktivitas ringan dalam 1-2 minggu, dan risiko kambuh lebih rendah dengan pemasangan mesh. Pada operasi darurat dengan usus terjepit, prognosis bergantung pada kondisi usus dan kecepatan tindakan",
+    "resiko": "Nyeri luka operasi, memar atau bengkak di lipat paha atau kantong buah zakar, kumpulan cairan di bawah luka (seroma), sulit buang air kecil sementara setelah operasi, mual dan muntah setelah pembiusan",
+    "tata_cara": "Pasien dipuasakan sesuai protokol dan menjalani pemeriksaan pra-anestesi, kemudian dengan anestesi spinal, umum, atau lokal dilakukan sayatan di atas lokasi hernia. Kantong hernia dibuka, isinya diperiksa lalu dikembalikan ke rongga perut, kemudian kantong hernia diikat dan dipotong (herniotomi). Selanjutnya dinding perut yang lemah diperbaiki dengan jahitan (herniorafi) dan/atau diperkuat dengan pemasangan jaring sintetis (mesh/hernioplasti). Operasi dapat dilakukan secara terbuka atau laparoskopi. Bila ditemukan usus atau jaringan yang sudah mati akibat terjepit, dilakukan pemotongan dan penyambungan usus (reseksi anastomosis) sesuai temuan saat operasi",
+    "tindakan": "Tindakan Herniotomi dan Herniorafi / Hernioplasti",
+    "tujuan": "Mengembalikan isi hernia ke rongga perut, menutup dan memperkuat dinding perut yang lemah untuk mencegah hernia kambuh, serta mencegah atau mengatasi usus terjepit"
+  },
   "Tindakan Insisi Furunkel / Karbunkel": {
     "alternatif": "Antibiotik saja pada kasus ringan.",
     "checklist": false,
